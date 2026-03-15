@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Wandering Photographer</title>
+  <!--This is where we style the body-->
+  <style>
+    body {
+      font-family: Georgia, serif;
+      max-width: 650px;
+      margin: 0 auto;
+      padding: 20px;
+      background: #f9f6f1;
+      color: #222;
+    }
+
+    a { color: #222; }
+    a:hover, a:focus { text-decoration: underline; }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #222;
+      margin-bottom: 15px;
+      padding-bottom: 10px;
+    }
+
+    nav a { margin-right: 15px; text-decoration: none; }
+
+    article {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      margin-bottom: 25px;
+      overflow: hidden;
+    }
+
+    article img { width: 100%; height: auto; }
+
+    .card-body { padding: 12px; }
+
+    article h2 { margin: 0 0 5px; font-size: 1.05rem; }
+
+    article p { margin: 0 0 10px; color: #444; font-size: 0.95rem; }
+
+    button {
+      background: #333;
+      color: #fff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    button:hover, button:focus {
+      background: #000;
+      outline: 3px solid #0057b8;
+    }
+
+    footer {
+      margin-top: 30px;
+      border-top: 1px solid #ddd;
+      padding-top: 10px;
+      font-size: 0.85rem;
+      color: #555;
+    }
+  </style>
+  <!--the footer-->
+</head>
+<!--This for the link and img-->
+<body>
+
+  <a href="#main" style="position:absolute;left:-999px" onfocus="this.style.left='10px'">Skip to main content</a>
+
+    <img src="TheDivider.png" alt="TheDivider">
+
+  <header>
+    <h1>The Wandering Photographer</h1>
+    <a href="checkout.html" aria-label="View shopping basket"><img src="shopping.svg" alt="shopping" width="20" height="20"> Basket</a>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="blog.html">Blog</a>
+    <a href="about.html">About me</a>
+  </nav>
+  <!--This for the basket-->
+  <main id="main">
+
+    <article>
+      <img src="OceanPhoto.jpg" alt="View from an ice shelf over calm arctic waters at dusk with a pink horizon" />
+      <div class="card-body">
+        <h2>Arctic Coast, Greenland</h2>
+        <p>This was from a fabulous trip to the coast of Greenland with my family. The water was lovely — but very cold!</p>
+        <button type="button" aria-label="Add Arctic Coast, Greenland to basket">Add to basket</button>
+      </div>
+    </article>
+    <!--photo and basket-->
+    <article>
+      <img src="BridgePhoto.jpg" alt="Close-up view of the Golden Gate Bridge's red steel tower against a blue sky" />
+      <div class="card-body">
+        <h2>Golden Gate Bridge, San Francisco</h2>
+        <p>A picture of the Golden Gate Bridge. New York! New York!</p>
+        <button type="button" aria-label="Add Golden Gate Bridge to basket">Add to basket</button>
+      </div>
+    </article>
+    <!--photo-->
+    <article>
+      <img src="ValleyPhoto.jpg" alt="Aerial view of a long fjord winding between rocky mountains in Greenland" />
+      <div class="card-body">
+        <h2>Glacial River Valley, Greenland</h2>
+        <p>Another great photo from Greenland. It's a river valley where a glacier used to be.</p>
+        <button type="button" aria-label="Add Glacial River Valley to basket">Add to basket</button>
+      </div>
+    </article>
+    <!--Div into card body-->
+    <article>
+      <img src="WaterfallPhoto.jpg" alt="A tall waterfall cascading down lush green cliffs into mist" />
+      <div class="card-body">
+        <h2>Tropical Waterfall</h2>
+        <p>The waterfall made such a lovely sound. I could have fallen asleep!</p>
+        <button type="button" aria-label="Add Tropical Waterfall to basket">Add to basket</button>
+      </div>
+    </article>
+
+  </main> 
+  <!--footer-->
+  <footer>
+    <p>&copy; 2018 The Wandering Photographer</p>
+    <a href="index.html">Home</a> |
+    <a href="blog.html">Blog</a> |
+    <a href="about.html">About me</a>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!--The header part of the body-->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>J's Gallery</title>
+  <link href="" rel="stylesheet"/>
+  <!--color, fontsize, backround color, fontfamily-->
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #d6d6d0;
+      font-family: 'Lora', Georgia, serif;
+      color: #111;
+    }
+
+
+    header {
+      text-align: center;
+      padding: 36px 20px 10px;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', 'Times New Roman', serif;
+      font-size: clamp(2.8rem, 8vw, 5rem);
+      font-weight: 700;
+      letter-spacing: -1px;
+      line-height: 1.1;
+    }
+
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      padding: 18px 0 24px;
+    }
+
+    nav a {
+      font-family: 'Lora', serif;
+      font-size: 1.05rem;
+      color: #1a1aff;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    nav a:hover {
+      color: #0000aa;
+    }
+
+    .intro {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 20px 28px;
+      font-size: 0.97rem;
+      line-height: 1.65;
+    }
+
+    .intro::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+
+    .intro-image {
+      float: right;
+      width: 280px;
+      height: 280px;
+      object-fit: cover;
+      margin-left: 24px;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .intro p + p {
+      margin-top: 18px;
+    }
+
+    .gallery {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 0 40px;
+    }
+
+    .row-1 {
+      display: grid;
+      grid-template-columns: 3fr 2fr;
+      gap: 0;
+      height: 260px;
+    }
+
+    .row-1 video {
+      width: 100%;
+      height: 72%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .row-1 img {
+      width: 100%;
+      height: 80%;
+      object-fit: cover;
+      display: block;
+    }
+    .row-2 {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 0;
+      height: 220px;
+    }
+    
+    .row-2 img {
+      width: 100%;
+      height: 75%;
+      object-fit: cover;
+      display: block;
+    }
+    
+  
+    .row-3 {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 0;
+      height: 220px;
+    }
+    
+    .row-3 img {
+      width: 100%;
+      height: 80%;
+      object-fit: cover;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+
+  <header>
+    <h1>J's Gallery</h1>
+  </header>
+
+  <!--link on the header-->
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Gallery</a>
+  </nav>
+
+  <!--intro image-->
+  <div class="intro">
+    <img
+      class="intro-image"
+      src="COW.jpg"
+      alt="COW.jpg"
+    />
+    <p>Lorem ipsum odor amet, consectetuer adipiscing elit. Praesent mollis adipiscing per id libero libero. Tempus pretium netus molestie scelerisque facilisis tristique volutpat ultricies. Nostra ligula ac pulvinar rutrum non rhoncus mauris facilisi. Quisque maximus commodo sollicitudin, montes congue imperdiet. Est malesuada vivamus vestibulum ante aenean class. Per integer aptent ullamcorper sagittis posuere dignissim morbi scelerisque. Fringilla primis sagittis lorem erat integer; vulputate nullam. Porta purus habitant id fermentum nec ex, proin mauris sem.</p>
+    <p>Lectus ultrices nibh lobortis tempus facilisis sit conubia taciti. Non torquent amet nibh elit ante fermentum praesent cras. Et suspendisse egestas eros erat aptent sollicitudin. Nulla tortor purus posuere auctor himenaeos malesuada. Turpis phasellus enim venenatis aliquam pellentesque senectus, id ultrices. Praesent tellus consequat phasellus cubilia mattis mauris natoque litora. Fringilla cursus montes inceptos nec venenatis platea.</p>
+  </div>
+
+  <!--Gallery-->
+  <div class="gallery">
+
+    <!--row 1 video-->
+    <div class="row-1">
+      <video controls poster="video.mp4">
+        <source src="video.mp4" type="video/mp4"/>
+        Your browser does not support the video tag.
+      </video>
+      <img
+        src="img4598.jpg"
+        alt="img4598.jpg"
+      />
+    </div>
+
+    <!--row 2-->
+    <div class="row-2">
+      <img
+        src="img4532.jpg"
+        alt="img4532.jpg"
+      />
+      <img
+        src="photo_2018_02_01.jpg"
+        alt="photo_2018_02_01.jpg"
+      />
+
+    </div>
+
+    <!--row 3-->
+    <div class="row-3">
+      <img
+        src="photo_2018_02_31.jpg"
+        alt="photo_2018_02_31.jpg"
+      />
+      <img
+        src="johns car jpg.jpg"
+        alt="johns car jpg.jpg"
+      />
+    </div>
+
+  </div>
+
+</body>
+</html>
